@@ -10,6 +10,7 @@ import Resources from './pages/Resources.jsx'
 import Hospitals from './pages/Hospitals.jsx'
 import Shelters from './pages/Shelters.jsx'
 import Reports from './pages/Reports.jsx'
+import EmergencyContacts from './pages/EmergencyContacts.jsx'
 import { checkBackendHealth, submitEmergency } from './api.js'
 
 const ORDER = [
@@ -90,6 +91,7 @@ export default function App() {
       case 'hospitals': return <Hospitals />
       case 'shelters':  return <Shelters />
       case 'reports':   return <Reports />
+      case 'emergency-contacts': return <EmergencyContacts />
       default:          return (
         <Dashboard
           ORDER={ORDER}
