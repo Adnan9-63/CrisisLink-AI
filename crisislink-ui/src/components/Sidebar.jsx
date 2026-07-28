@@ -11,6 +11,7 @@ import {
   Menu,
   Siren,
   Zap,
+  Phone,
 } from "lucide-react";
 
 const NAV_ITEMS = [
@@ -22,6 +23,7 @@ const NAV_ITEMS = [
   { id: "hospitals", label: "Hospitals", icon: Building2 },
   { id: "shelters", label: "Shelters", icon: House },
   { id: "reports", label: "Reports", icon: FileText },
+  { id: "emergency-contacts", label: "Emergency Contacts", icon: Phone },
 ];
 
 export default function Sidebar({

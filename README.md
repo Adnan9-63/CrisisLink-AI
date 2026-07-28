@@ -51,6 +51,39 @@ Resource Shelter Medical            (parallel)
 
 ---
 
+## Key Features
+
+### 🚨 Emergency Contact Directory
+Instant access to national and regional emergency services. The feature includes:
+- **25+ Emergency Contacts** (Police, Fire, Ambulance, Disaster Response, Medical, etc.)
+- **National Level Services** (112, 100, 101, 102, NDMA, etc.)
+- **Regional Coverage** (Delhi, Mumbai, Bangalore, Kolkata)
+- **Smart Search & Filtering** (by name, number, category, region)
+- **One-Tap Calling** (mobile-optimized direct phone access)
+- **Color-Coded Categories** (visual identification of emergency types)
+
+👉 For detailed feature documentation, see **[EMERGENCY_CONTACTS_FEATURE.md](./EMERGENCY_CONTACTS_FEATURE.md)**
+
+### 🤖 Multi-Agent Disaster Response Workflow
+- SOS Verification
+- Damage Assessment  
+- Priority Classification
+- Resource Allocation
+- Shelter Recommendation
+- Medical Assistance
+- Security & Audit Logging
+- Human Approval Gate
+- Communication Planning
+
+### 📍 Dashboard & Visualization
+- Live incident map
+- Real-time resource tracking
+- Hospital & shelter locator
+- Active incident monitoring
+- AI agent execution trace
+
+---
+
 ## Folder Structure
 
 ```text
@@ -65,9 +98,23 @@ crisislink-ai/
 │   ├── mcp_server.py           FastMCP server exposing all tools over stdio
 │   ├── mcp_client.py           shared McpToolset used by tool-calling agents
 │   └── config.py               environment-driven settings
+├── crisislink-ui/
+│   ├── src/
+│   │   ├── pages/
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── LiveMap.jsx
+│   │   │   ├── Incidents.jsx
+│   │   │   ├── AIAgents.jsx
+│   │   │   ├── Resources.jsx
+│   │   │   ├── Hospitals.jsx
+│   │   │   ├── Shelters.jsx
+│   │   │   ├── Reports.jsx
+│   │   │   └── EmergencyContacts.jsx  (NEW - Emergency Contact Directory)
+│   │   └── components/           UI components and routing
 ├── fast_api_app.py             FastAPI service (/sos, /health)
 ├── README.md
 ├── SUBMISSION_WRITEUP.md
+├── EMERGENCY_CONTACTS_FEATURE.md  (NEW - Feature documentation)
 ├── DEMO_SCRIPT.txt
 ├── Makefile
 ├── pyproject.toml
